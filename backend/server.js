@@ -29,7 +29,7 @@ function checkPassword(password, storedHash) {
     return crypto.timingSafeEqual(hashBuffer, originalBuffer);
 }
 
-// Create database tables
+
 async function initializeDatabase() {
     try {
         const schemaPath = path.join(
@@ -94,7 +94,7 @@ app.get("/api/events", async (req, res) => {
     }
 });
 
-// Get single event by id
+
 app.get("/api/events/:id", async (req, res) => {
     const eventId = parseInt(req.params.id, 10);
     const userId = parseInt(req.query.user_id, 10);
@@ -227,7 +227,7 @@ async function markPaymentFailed(client, transactionId, registrationId) {
     );
 }
 
-// Create a Razorpay order and pending registration
+
 app.post("/api/payment/create-order", async (req, res) => {
     const eventId = parseInt(req.body.event_id, 10);
     const userId = parseInt(req.body.user_id, 10);
@@ -395,7 +395,7 @@ app.post("/api/payment/create-order", async (req, res) => {
     }
 });
 
-// Verify Razorpay payment signature and confirm registration
+
 app.post("/api/payment/verify", async (req, res) => {
     const transactionId = parseInt(req.body.transaction_id, 10);
     const orderId = req.body.razorpay_order_id || "";
@@ -477,7 +477,7 @@ app.post("/api/payment/verify", async (req, res) => {
     }
 });
 
-// Mark pending payment as failed if checkout is closed or fails
+
 app.post("/api/payment/cancel", async (req, res) => {
     const transactionId = parseInt(req.body.transaction_id, 10);
 
@@ -510,7 +510,7 @@ app.post("/api/payment/cancel", async (req, res) => {
     }
 });
 
-// Get all events a student has registered for
+
 app.get("/api/my-events/:userId", async (req, res) => {
     const userId = parseInt(req.params.userId, 10);
 

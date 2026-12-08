@@ -6,10 +6,6 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   font-family: Arial, Helvetica, sans-serif;
   background: #0b0b0f;
@@ -40,7 +36,6 @@ body {
   font-size: 14px;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.3s ease;
 }
 
 .register-btn:hover {
@@ -153,12 +148,10 @@ body {
   padding: 13px 28px;
   border-radius: 6px;
   font-weight: bold;
-  transition: 0.3s ease;
 }
 
 .explore-btn:hover {
   background: #ffc15a;
-  transform: translateY(-3px);
 }
 
 /* Events Section */
@@ -198,12 +191,10 @@ body {
   border: 1px solid #292936;
   border-radius: 10px;
   cursor: pointer;
-  transition: 0.3s ease;
 }
 
 .event-card:hover {
   border-color: #f5a623;
-  transform: translateY(-3px);
 }
 
 .event-info h3 {
@@ -227,7 +218,6 @@ body {
   font-size: 14px;
   font-weight: bold;
   white-space: nowrap;
-  transition: 0.3s ease;
 }
 
 .view-btn:hover {
@@ -307,7 +297,6 @@ body {
   font-size: 15px;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.3s ease;
 }
 
 .pay-btn:hover:not(:disabled) {

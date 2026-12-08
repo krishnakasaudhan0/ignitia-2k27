@@ -1,6 +1,5 @@
 import { useState } from "react";
-
-const API_URL = "http://localhost:3000/api";
+import { API_URL } from "../api";
 
 function RegisterModal({ onClose, onSuccess }) {
   const [rollNo, setRollNo] = useState("");
